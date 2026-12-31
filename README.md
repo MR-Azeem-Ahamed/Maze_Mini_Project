@@ -1,5 +1,9 @@
 # Maze_Mini_Project
 
+<p align="center">
+  <img src="images/maze_logo.png" alt="Maze Logo" width="260">
+</p>
+
 New Year Message Maze (2027)
 A retro-styled, multi-page HTML/CSS/JS web maze built as a New Year surprise for friends. Navigate through 10 distinct rooms, choose wisely between two buttons in every room, memorize the path, and unlock the final Happy New Year 2027 celebration page.
 ---
@@ -49,6 +53,11 @@ Project Structure
 ├── rtn_page.html & rtn_page.css               # Wrong-choice / return page
 └── surprise.html & surprise.css               # Final New Year 2027 surprise page
 ```
+---
+
+<p align="center">
+  <img src="images/pages_path.png" alt="pages path" width="260">
+</p>
 ---
 Tech Stack
 HTML5 — Semantic multi-page architecture
