@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Project name ==> New Year Message Maze  -->
+  <title>Maze Surprise</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paprika&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kumar+One&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dekko&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Federant&display=swap">
+
+  <link rel="icon" href="images/icon.png">
+
+</head>
+<body>
+<nav class="navbar">
+    <div class="nav-left">
+      <h4>Ready to play a game?</h4>
+    </div>
+    <div class="nav-center">
+      <img src="images/maze_logo.png" alt="Logo" class="nav-logo">
+    </div>
+    <div class="nav-right">
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+        <img src="images/menu.svg" alt="Menu">
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="auth.html">Author</a></li>
+        <li><a href="htp.html">How to Play?</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <h1>Oops,</h1>
+    <h1>Your back to the beginning</h1>
+    <div class="how-to-play">
+  <h3>How to Play :</h3>
+
+  <ul>
+  <li>There is a set of <span class="caps">ROOMS</span> from 1 - 10.</li>
+  <li>Click Start to enter the <span class="caps">FIRST</span> room.</li>
+  <li>In each room, pick one of the two <span class="caps">BUTTONS</span>.</li>
+  <li><span class="caps">ONE</span> button takes you closer to the end, and the <span class="caps">OTHER</span> sends you back to the start.</li>
+  <li>Make it through all the rooms to <span class="caps">UNCOVER</span> the final message.</li>
+</ul>
+</div>
+    <a href="p1.html" class="start-btn" aria-label="Start game">
+      <img src="images/start_btn.png" alt="Start">
+    </a>
+
+
+
+  </main>
+  <footer class="footer">
+    <p><span>&copy; 2026 Maze Surprise</span><br><span>All rights reserved.</span></p>
+    <p>Made with ❤︎ by Azeem</p>
+    <p>Finland</p>
+  </footer>
+
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+
+</body>
+</html>

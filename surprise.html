@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Paprika&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kumar+One&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dekko&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Federant&display=swap">
+
+  <link rel="stylesheet" href="surprise.css">
+  <title>HAPPY NEW YEAR!</title>
+</head>
+<body>
+  <div class="confetti-container" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+<nav class="navbar">
+    <div class="nav-left">
+      <h4>YOU FINISHED THE GAME!</h4>
+    </div>
+    <div class="nav-center">
+      <img src="images/maze_logo.png" alt="Logo" class="nav-logo">
+    </div>
+    <div class="nav-right">
+      <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+        <img src="images/menu.svg" alt="Menu">
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="auth.html">Author</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <h1>HAPPY NEW YEAR</h1><br>
+    <h1>2027</h1>
+    <div class="note">
+  <h3>A Small Note Form Me </h3>
+
+  <ul>
+    <p>I just wanted to say—whatever last year threw at you, you made it through, and you’re still here putting in the work. Going into 2027, don’t sell yourself short. You’ve got more capability than you give yourself credit for. Let’s make this the year with actually what we want. Take care of yourself, keep pushing forward, and make 2027 yours.</p>
+</ul>
+</div>
+<div class="surprise-corner-actions" aria-label="Project links and keepsake">
+  <p class="corner-label">Star this project in git hub</p>
+  <span class="corner-arrows" aria-hidden="true">★</span>
+  <span class="corner-arrows" aria-hidden="true">↧↧↧</span>
+
+  <div class="link-stack">
+    <a href="" target="_blank" rel="noopener noreferrer" class="corner-btn">GitHub</a>
+    <a href="https://www.linkedin.com/in/azeem-ahamed-rilwan/" target="_blank" rel="noopener noreferrer" class="corner-btn">LinkedIn</a>
+  </div>
+
+  <p class="corner-label">Save this moment</p>
+  <span class="corner-arrows" aria-hidden="true">↧↧↧</span>
+  <a href="images/save.jpeg" download="New_Year_Wishes_Azeem.jpg" class="corner-btn download-btn">Save</a>
+</div>
+
+  </main>
+
+  <footer class="footer">
+    <p><span>&copy; 2026 Maze Surprise</span><br><span>All rights reserved.</span></p>
+    <p>Made with ❤︎ by Azeem</p>
+    <p>Finland</p>
+  </footer>
+
+  <script>
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburgerBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

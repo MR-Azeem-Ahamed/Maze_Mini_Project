@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Federant&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: #4B2E20;
+  cursor: url(cursors/p_cursors/cursor_p1.svg), auto;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -100%;
+  z-index: -1;
+  pointer-events: none;
+  transform: rotate(45deg);
+  transform-origin: center;
+  opacity: 0.4;
+  background-color: #4B2E20;
+  background-image:
+    linear-gradient(#67402d 1px, transparent 1px),
+    linear-gradient(to right, #67402d 1px, #4B2E20 1px);
+  background-size: 14px 14px;
+}
+
+button,
+a {
+  cursor: url(cursors/p_cursors/cursor_p1.svg), auto;
+}
+
+.navbar {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #402619;
+  backdrop-filter: blur(6px);
+  border-bottom: 4px solid #FCF0C1;
+}
+
+.nav-center {
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-logo {
+  height: 45px;
+  width: auto;
+  display: block;
+}
+
+.room-main {
+  position: relative;
+  z-index: 1;
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 56px 24px 72px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 56px;
+}
+
+.room-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.room-header h1 {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  line-height: 1.15;
+  font-family: "Federant", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #FEEEBE;
+}
+
+h1 {
+  font-family: "Federant", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.room-header h3 {
+  font-size: clamp(1rem, 2.4vw, 1.55rem);
+  font-weight: 400;
+  line-height: 1.45;
+  font-family: "Silkscreen", sans-serif;
+  color: #FEEEBE;
+}
+
+/* Staggered positions matching the mockup */
+.choice-arena {
+  position: relative;
+  width: 100%;
+  min-height: 320px;
+}
+
+.r1-btn,
+.r2-btn {
+  position: absolute;
+  display: inline-block;
+  transition: transform 0.16s ease;
+}
+
+.r1-btn {
+  top: 0;
+  left: 10%;
+}
+
+.r2-btn {
+  bottom: 0;
+  right: 10%;
+}
+
+.r1-btn img,
+.r2-btn img {
+  display: block;
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+}
+
+.r1-btn:hover,
+.r2-btn:hover {
+  transform: translateY(-4px);
+}
+
+@media (max-width: 680px) {
+  .choice-arena {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .r1-btn,
+  .r2-btn {
+    position: static;
+  }
+}

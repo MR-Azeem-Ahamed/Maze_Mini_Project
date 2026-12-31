@@ -1,0 +1,170 @@
+@import url("https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&display=swap");
+
+
+body{
+  cursor: url(cursors/letter-a.svg),auto;
+ }
+
+body.page-author {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 2.5rem 6vw;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #F7ECCD;
+  background-color: #142707;
+
+  background-image: url("images/auth/image_of_azeem.png");
+  background-position: calc(100% - 4vw) bottom;
+  background-size: auto min(92vh, 760px);
+  background-repeat: no-repeat;
+  background-position: right 6vw bottom;
+  background-size: auto min(88vh, 680px);
+  box-sizing: border-box;
+}
+
+.page-author .stars {
+  display: none;
+}
+
+.page-author .author-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 2.5rem 2.25rem;
+  text-align: left;
+  background: rgba(19, 38, 5, 0.88);
+  border: 1px solid rgba(188, 199, 106, 0.35);
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+}
+
+.page-author .eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #BCC76A;
+}
+
+.page-author h1 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(2rem, 4.5vw, 2.75rem);
+  line-height: 1.1;
+  color: #F7ECCD;
+  font-family: "Sedgwick Ave Display", cursive;
+  letter-spacing: 0.03em;
+}
+
+.page-author h1 span {
+  color: #BCC76A;
+}
+
+.page-author .author-role {
+  margin: 0 0 1.5rem;
+  font-size: 0.96rem;
+  color: rgba(247, 236, 205, 0.78);
+}
+
+.page-author .author-vibe {
+  margin: 0 0 1.75rem;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid #BCC76A;
+  border-radius: 0 12px 12px 0;
+  background: rgba(188, 199, 106, 0.12);
+  color: #F7ECCD;
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.page-author .author-section {
+  margin-bottom: 1.35rem;
+}
+
+.page-author .author-section h2 {
+  margin: 0 0 0.45rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #BCC76A;
+}
+
+.page-author .author-section p {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  color: rgba(247, 236, 205, 0.86);
+}
+
+.page-author .pill-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.35rem 0 0;
+  padding: 0;
+}
+
+.page-author .pill-list li {
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(188, 199, 106, 0.14);
+  border: 1px solid rgba(188, 199, 106, 0.4);
+  color: #F7ECCD;
+  font-size: 0.88rem;
+}
+
+.page-author .author-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 2rem;
+}
+
+.page-author .btn-start,
+.page-author .btn-secondary {
+  display: inline-block;
+  padding: 0.85rem 1.8rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+  cursor: url(cursors/letter-a.svg),auto;
+}
+
+.page-author .btn-start {
+  background: #BCC76A;
+  color: #132605;
+}
+
+.page-author .btn-start:hover {
+  background: #F7ECCD;
+  transform: translateY(-2px);
+}
+
+.page-author .btn-secondary {
+  background: transparent;
+  border: 1px solid rgba(247, 236, 205, 0.4);
+  color: #F7ECCD;
+}
+
+.page-author .btn-secondary:hover {
+  border-color: #BCC76A;
+  background: rgba(188, 199, 106, 0.14);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 735px) {
+  body.page-author {
+    justify-content: center;
+    background-image: none;
+  }
+}
+
+
+
+
