@@ -56,9 +56,9 @@ Project Structure
 ---
 
 <p align="center">
-  <img src="images/pages_path.png" alt="pages path" width="260">
+  <img src="images/pages_path.png" alt="pages path" width="800">
 </p>
----
+
 Tech Stack
 HTML5 — Semantic multi-page architecture
 CSS3 — CSS Grid, Flexbox, layered gradient grid backgrounds, custom cursors, responsive media queries, and animations
